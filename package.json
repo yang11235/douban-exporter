@@ -1,8 +1,8 @@
 {
-  "name": "douban-book-exporter",
-  "version": "8.6.0",
+  "name": "douban-exporter",
+  "version": "9.1.0",
   "private": true,
-  "description": "豆瓣「读过」列表导出为 CSV 的 Tampermonkey 脚本",
+  "description": "豆瓣「读过」与「看过」记录导出为 CSV 的 Tampermonkey 脚本",
   "license": "MIT",
   "engines": {
     "node": ">=20"
